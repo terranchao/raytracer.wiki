@@ -20,6 +20,6 @@ const Vec3 ray{
 };
 ```
 
-This has the beneficial side effect of putting the vector dimensions into pixel/raster space, and it seems to do just what I need:
+This has the added benefits of less computation, as well as putting the vector dimensions into pixel/raster space. It seems to do just what I need:
 
 <img src="https://github.com/terranchao/raytracer/assets/5587757/7a462303-1af7-4da7-9482-b818d21cbf7b" width="512"></img>
