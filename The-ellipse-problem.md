@@ -11,7 +11,7 @@ const Vec3 ray{
 };
 ```
 
-But we can actually achieve a simpler vector form by scaling it — we are allowed to scale it because we only care about its direction. By moving some of the terms around, we get to the simplified formula below:
+But we can actually achieve a simpler vector form by scaling it — and we are allowed to scale it because we only care about its direction. By moving some of the terms around, we get to the simplified formula below:
 ```cpp
 const Vec3 ray{
     (pixel_x+0.5f)-SCREEN_WIDTH_HALF,
