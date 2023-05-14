@@ -1,4 +1,4 @@
-Some bugs made for some interesting results:
+Some bugs made for some interesting results.
 
 ![bug1](https://github.com/terranchao/raytracer/assets/5587757/b44b114b-b03e-456f-b026-7459a000f45a)
 
